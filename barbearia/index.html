@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="Projeto demonstrativo de site para barbearia Viking.">
+    <title>Barbearia Viking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="inicio">
+        <nav class="nav container" aria-label="Navegação principal">
+            <a class="brand" href="#inicio" aria-label="Barbearia Viking - início">
+                <span class="brand-mark" aria-hidden="true">V</span>
+                <span>VIKING <b>BARBER</b></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-links">
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre nós</a>
+                <a href="#contato">Contato</a>
+                <a class="nav-cta" href="#contato">Agendar agora</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <p class="eyebrow">Barbearia premium em Cidade Exemplo</p>
+                <h1>Seu estilo.<br><span>Nosso cuidado.</span></h1>
+                <p class="hero-copy">Cortes precisos, barba alinhada e uma experiência feita para você sair confiante.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#contato">Agendar horário</a>
+                    <a class="button button-outline" href="#servicos">Ver serviços</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats" aria-label="Informações da barbearia">
+            <div class="container stats-grid">
+                <div><strong>10+</strong><span>Anos de experiência</span></div>
+                <div><strong>5k+</strong><span>Clientes atendidos</span></div>
+                <div><strong>4.9</strong><span>Avaliação média</span></div>
+            </div>
+        </section>
+
+        <section class="section services" id="servicos">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow dark">O que fazemos</p>
+                    <h2>Nossos serviços</h2>
+                </div>
+
+                <div class="service-grid">
+                    <article class="service-card">
+                        <div class="service-image haircut" role="img" aria-label="Corte masculino"></div>
+                        <div class="service-body">
+                            <span>01</span>
+                            <h3>Corte masculino</h3>
+                            <p>Consultoria de estilo e acabamento impecável para seu visual.</p>
+                            <strong>R$ 45</strong>
+                        </div>
+                    </article>
+
+                    <article class="service-card featured">
+                        <div class="service-image beard" role="img" aria-label="Barba alinhada"></div>
+                        <div class="service-body">
+                            <span>02</span>
+                            <h3>Barba & desenho</h3>
+                            <p>Alinhamento completo, toalha quente e hidratação.</p>
+                            <strong>R$ 35</strong>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-image combo" role="img" aria-label="Corte e barba"></div>
+                        <div class="service-body">
+                            <span>03</span>
+                            <h3>Corte + barba</h3>
+                            <p>O combo completo para renovar seu visual por completo.</p>
+                            <strong>R$ 70</strong>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="sobre">
+            <div class="about-image" role="img" aria-label="Interior da barbearia"></div>
+            <div class="about-content">
+                <p class="eyebrow">Nossa essência</p>
+                <h2>Mais que corte.<br>Uma experiência.</h2>
+                <p>A Viking nasceu para resgatar o cuidado masculino sem fórmulas prontas. Aqui, cada detalhe importa: do atendimento ao acabamento final.</p>
+                <ul>
+                    <li><span>✓</span> Profissionais especializados</li>
+                    <li><span>✓</span> Ambiente exclusivo</li>
+                    <li><span>✓</span> Produtos premium</li>
+                </ul>
+                <a class="text-link" href="#contato">Conheça a barbearia <span>→</span></a>
+            </div>
+        </section>
+
+        <section class="testimonial">
+            <div class="container testimonial-content">
+                <div class="stars" aria-label="5 estrelas">★★★★★</div>
+                <blockquote>“Lugar incrível. Atendimento excelente, ambiente top e o melhor corte que já fiz na região.”</blockquote>
+                <p>— João Silva, Cliente Exemplo</p>
+            </div>
+        </section>
+
+        <section class="cta" id="contato">
+            <div class="container cta-content">
+                <div>
+                    <p class="eyebrow">Seu novo visual começa aqui</p>
+                    <h2>Pronto para mudar o jogo?</h2>
+                </div>
+                <a class="button button-primary" href="#" aria-label="Exemplo de agendamento pelo WhatsApp">Agendar pelo WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand" href="#inicio">
+                    <span class="brand-mark" aria-hidden="true">V</span>
+                    <span>VIKING <b>BARBER</b></span>
+                </a>
+                <p>Rua Exemplo, 123 - Bairro Demonstrativo<br>Cidade Exemplo - SP</p>
+            </div>
+            <div>
+                <h3>Horários</h3>
+                <p>Seg - Sex: 09h às 20h<br>Sábado: 09h às 18h</p>
+            </div>
+            <div>
+                <h3>Contato</h3>
+                <p>(00) 00000-0000<br>contato@exemplo.com.br</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Viking Barber. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const links = document.querySelector('.nav-links');
+
+        toggle.addEventListener('click', () => {
+            const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+            toggle.setAttribute('aria-expanded', String(!isOpen));
+            links.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                toggle.setAttribute('aria-expanded', 'false');
+                links.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
